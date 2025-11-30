@@ -5,7 +5,7 @@ TODO: Record with PCDoctor 1.7/1.9
 - Funnel-test
 
 TODO: Editing the recording with Audacity
-- Cut all seek samples individual clips
+- Cut all seek samples to individual clips
 - Name clips: up79, down78, up77...etc.
 - Fine-tune all clips to correct length
 - Possible fade-out effects per clip
