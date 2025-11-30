@@ -12,6 +12,7 @@ TODO: Editing the recording with Audacity
 - Cut FDD motor sound to separate clip and verify it's a good loop
 - Export each clip to a WAV file with a proper name DrivePhysSize_DriveModel_DriveMake_DriveCapacity_DriveTracks.wav
   - E.g. Panasonic_JU256_1.2MB_80tracks_seek_up1.wav
+- Add the exported clips to "assets/sounds/fdd/DrivePhysSize_DriveModel_DriveMake_DriveCapacity_DriveTracks" -folder
 
 TODO: Update audio profiles configuration file
 - Add new profile with proper full name and internal name
