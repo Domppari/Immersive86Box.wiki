@@ -1,4 +1,25 @@
-Coming...
+# Adding floppy drive sample set to 86box (5.3)
+
+You're in correct place if you're keen to write and new floppy disk (FDD) sounds sample set for the 86box! The following things need to happen for it to succeed. I will later elaborate each section in more detail.
+
+## Creation an FDD sample set requires
+1. FDD sound recordings from an actual drive
+2. Edit the FDD sound samples by cutting only the relevent parts and save/export to disk
+3. Add new sample set to assets/sounds/fdd/fdd_audio_profile.cfg configuration
+
+## 
+
+
+
+- From 0...79 up
+- From 79...0 down
+- Spindle engine startup
+- Spindle engine shutdown
+- Spindle engine running
+- Optionally BIOS specific POST test samples
+
+- So you basically end up with 79 up samples and 79 down samples, which is 158 samples.
+- These samples need to be in WAV format, 16-bit, 48000KHz PCM preferably mono samples
 
 TODO: Record with PCDoctor 1.7/1.9
 - Full-seek
