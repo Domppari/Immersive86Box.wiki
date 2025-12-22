@@ -17,9 +17,15 @@ You're in correct place if you're keen to write and new floppy disk (FDD) sounds
 - Spindle motor running sample
 - Optional: BIOS POST tes specific samples
 
-Samples recordings can be in any formet that your audio editor accepts. The final edited samples need to be in PCM WAVE format, 16-bit, 48000Hz and preferably mono.
+Sample recordings can be in any formet that your audio editor accepts. **The final edited samples need to be in PCM WAVE format, 16-bit, 48000Hz and preferably mono.**
 
-Best tool to produce all the required FDD seeks from the real drive is using PCDoctor v1.7 or v1.9. PCDoctor will go through various FDD tests, but only need the high/low seek test and funnel seek test. The high/low seek test seeks from bottom trackm to max-tracka and back. We'll get the 0->79 and 79->0 from this test. The funnel tests does seek from 0 up to 79, 79 down to 1, 1 up to 78, 78 down to 2 and so on until the up/down seeks meet in the middle and go in the other direction and eventually get back 78 down to 1, 1 up to 79 and finally 79 down to 0. In this test we get all the samples we need.
+Best tool to produce all the required FDD seeks from the real drive is PCDoctor v1.7 or v1.9. PCDoctor will go through various FDD tests, but we only need the high/low seek test and funnel seek test. The high/low seek test seeks from bottom track to maxtrack and back. We'll get the 0->79 and 79->0 from this test. The funnel tests does seek from 0 up to 79, 79 down to 1, 1 up to 78, 78 down to 2 and so on until the up/down seeks meet in the middle and go in the other direction and eventually get back 78 down to 1, 1 up to 79 and finally 79 down to 0. In this test we get all the samples we need.
+
+As an option, you can also record BIOS POST test specific samples if you want to get really authentic.
+
+
+## 2. Editing the samples for 86box
+
 
 
 
