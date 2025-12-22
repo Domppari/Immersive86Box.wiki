@@ -7,7 +7,17 @@ You're in correct place if you're keen to write and new floppy disk (FDD) sounds
 2. Edit the FDD sound samples by cutting only the relevent parts and save/export to disk
 3. Add new sample set to assets/sounds/fdd/fdd_audio_profile.cfg configuration
 
-## 
+## 1. Recording FDD sounds from a real drive
+
+86box sample set requires following samples to be present.
+- Seek samples from track 0 to 1 to 2 to 3...to 78 to 79. (on a 80 track drive)
+- Seek samples from track 79 to 78 to 77...to 0. (on a 80 track drive)
+- Spindle motor startup sample
+- Spindle motor stopping sample
+- Spindle motor running sample
+- Optional: BIOS POST tes specific samples
+
+Samples recordings can be in any formet that your audio editor accepts. The final edited samples need to be in PCM WAVE format, 16-bit, 48000kHz and preferably mono.
 
 
 
