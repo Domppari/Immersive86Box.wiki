@@ -27,7 +27,7 @@ As an option, you can also record BIOS POST test specific samples if you want to
 ## 2. Editing the samples for 86box
 
 Following screenshot contains first two tests from a PCDoctor recording and indicated the sections we're interested in.
-<img width="1838" height="458" alt="image" src="https://github.com/user-attachments/assets/4d546164-c5fe-4aed-a185-8a4d9d9ed214" />
+<img width="1838" height="258" alt="image" src="https://github.com/user-attachments/assets/4d546164-c5fe-4aed-a185-8a4d9d9ed214" />
 
 
 
