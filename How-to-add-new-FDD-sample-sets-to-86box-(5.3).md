@@ -35,7 +35,35 @@ First lets get the 0->79 and 79->0 samples. Following screenshots a section the 
 Usually in this point a create a separate track where I copy and paste all the seek clips and name the clips "79up", 79down". Then I start clipping the funnel test samples. I'll skip the first 0->79 and start from 79->1, 1->76 and so on. I'll clip the samples and name them.
 <img width="2556" height="152" alt="image" src="https://github.com/user-attachments/assets/84e411bc-d3d9-49e2-b41b-30d5e230832e" />
 
+After a splitted track to seek clips and named the clips, I usually edited each clip so that excess audio is removed and then used "Fade Out"-effect at the end of the clip to fade out last maybe couple of milliseconds. The idea here is that we don't want to cut too much as the track seek sound has small echo and if we cut the clip too short the resulting sample also sounds like it was cut in the end. Fading out also helps to reduce the "hard cut".
 
+Here I've cut and removed excess parts of the seek clips.
+<img width="1826" height="180" alt="image" src="https://github.com/user-attachments/assets/6943b27a-c776-41f8-8fda-22633a268f7c" />
+
+And applied the Fade out -effect at the end of each clip.
+<img width="1814" height="180" alt="image" src="https://github.com/user-attachments/assets/4918744c-f8c6-4791-a24a-915c4361cc8f" />
+
+After each clip sounds good and I'm happy with all the clips I'll export each clip separately (haven't found a better solution for this) by selecting the clip and hitting CTRL+SHIFT+E. Name the clip preferably in this forma:
+[MAKE]_[DISKSIZE]_[MODEL]_[CAPACITY]_[MAXTRACKS]tracks_[TRACKSEEKCOUNT][SEEKDIRECTION].wav
+
+For Example:
+- MAKE: Epson
+- DISKSIZE: 3.5/5.25
+- MODEL: SD-800
+- CAPACITY: 2.88M/1.44M/1.2M/720k...
+- MAXTRACKS: 40/80
+- TRACKSEEKCOUNT: 1...79
+- SEEKDIRECTION: up/down
+
+"Epson_3.5_SD-800_1.44M_80tracks_78down.wav"
+
+Notice also the settings in the export dialog:
+
+<img width="648" height="664" alt="image" src="https://github.com/user-attachments/assets/e50ad62a-dc6a-45ef-97e8-b8c0b915f21b" />
+
+Similarly you can clip the spindle motor starting sound, stopping sound and running sound. The running sound being the most important of these as you need to set the loop-mode active in Audacity and hear it by ear. The motor loop sound should not be too short - as it will start to sound really monotone and repeating, and not too long. Lenth from one second to maybe 1.5 seconds usually is a good choice.
+
+Spindle motor start and stop sound are typically much shorter.
 
 
 - From 0...79 up
