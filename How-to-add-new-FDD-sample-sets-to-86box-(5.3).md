@@ -65,6 +65,15 @@ Similarly you can clip the spindle motor starting sound, stopping sound and runn
 
 Spindle motor start and stop sound are typically much shorter.
 
+Ready sample clips should be stored to "assets/sounds/fdd/[simuiar folder name as in filename]"
+E.g. "assets/sounds/fdd/Epson_3.5_SD-800_1.44M_80tracks/"
+
+## 3. Adding samples to the FDD audio profile configuration file
+
+After you have all the samples ready and can add new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/"
+
+
+
 
 - From 0...79 up
 - From 79...0 down
