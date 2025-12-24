@@ -43,7 +43,7 @@ Here I've cut and removed excess parts of the seek clips.
 And applied the Fade out -effect at the end of each clip.
 <img width="1814" height="180" alt="image" src="https://github.com/user-attachments/assets/4918744c-f8c6-4791-a24a-915c4361cc8f" />
 
-After each clip sounds good and I'm happy with all the clips I'll export each clip separately (haven't found a better solution for this) by selecting the clip and hitting CTRL+SHIFT+E. Name the clip preferably in this forma:   
+After each clip sounds good and I'm happy with all the clips I'll export each clip separately (haven't found a better solution for this) by selecting the clip and hitting CTRL+SHIFT+E. Name the clip preferably in this format:   
 [MAKE]_[DISKSIZE]_[MODEL]_[CAPACITY]_[MAXTRACKS]tracks_[TRACKSEEKCOUNT][SEEKDIRECTION].wav
 
 For Example:
