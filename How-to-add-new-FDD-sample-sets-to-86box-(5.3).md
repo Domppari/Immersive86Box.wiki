@@ -126,4 +126,31 @@ seek_3track_time_ms = 40.0
 seek_77track_time_ms = 420.0
 seek_78track_time_ms = 430.0
 seek_79track_time_ms = 435.0
+total_tracks = 80
 ```
+
+The total_tracks is set to how many samples the profile contains. It can be 40 or 80. The behaviour is undefined, if using other values. Might work, or might not. Feel free to test it out, if you need to have drives with different track sizes.
+
+Now, the setting the seek times for each track is a bit tricky, as the same seek time is used for both up and down seek and their length may vary slighty +-10% on a real drive. What I did was, I opened each up/down sample in Audacity ja compared their length and set the seek time maybe 10% shorter of the shorter sample. E.g. If the shorter up sample is 150ms and down sample was 160ms, I would set seek_xxtrack_time_ms = 140ms.
+
+This seek time does not dictate how long the sample is played. The sample is always fully played to the end regardless on what seek time ms setting is set in profile configuration. This seek time ms tells only the FDD to wait that amount of time, before interrupt is returned as the seek is complete and next FDD operation can continue. **Warning: Setting not optimal values here, might break FDD handling on some OS'ses or systems.** So it would be good to test new fdd audio profiles with various systemns, from original IBM PC, PCJr to later systems and also different OS installation, like OS/2, Linux FDD installation medias.
+
+So, why would we allow the next FDD action to continue when the previous seek sample is not yet finished. Usually the rest of the sample is more like vibrations and echoes from the FDD housing, thus next seek operation can continue - it will also take same time for the OS to ask for next seek operation. The time varies up to 15ms - might be even higher on some systems. In the real drive the seek complete signal is given out, even when the actual audio is still echoing in the drive.
+
+There's also optional BIOS POST test specific seek samples.
+<img width="2936" height="150" alt="image" src="https://github.com/user-attachments/assets/48f3ddf8-e3dd-40ab-88d2-35ffbf7dff21" />
+
+Possible vendors are:
+- amibios
+- award
+- phoenix
+- ibm
+- compaq
+
+Although only Award and AMIBIOS have been tested. The BIOS detection relies on finding the string from BIOS ROM.
+
+So why would we need special samples for BIOS POST FDD test scenario. It turnes out that the FDD is in very different settings during the boot up until OS initializes the device. E.g. BIOS POST test might not wait BIOS single seek step test at all, and launch the next seek immediadely the previous is finished, when OS might wait as long as 15ms after the last seek was complete. Probably due to stability reasons. This means that using normal single seek sample wouldn't sound correct. BIOS POST specific smaple can be set to any track in the limits of the drive.
+
+Not for e.g. AMIBIOS the single seek are so quick that the  samples recorded from the real device are fused together and it's not easy to reproduce the same sound single seeks. This being the case the AMIBIOS has special path in the code, where when it does 48 track up and 38 tracks down, then it does 10 single seeks down, but the in the 86box implementation only the sample for 10->9 track is played and that sample plays actually the whole 10->0 track seek sound. Rest of 9...0 seeks don't play anything.
+
+Just to keep in mind that some BIOS POST test samples cannot be produced just be settings single seek samples and call it a day. Hopefully most of the can be reproduced digitally just be using the seek samples from real FDD without any tricks.
