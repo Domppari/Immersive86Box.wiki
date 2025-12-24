@@ -131,7 +131,7 @@ total_tracks = 80
 
 The total_tracks is set to how many samples the profile contains. It can be 40 or 80. The behaviour is undefined, if using other values. Might work, or might not. Feel free to test it out, if you need to have drives with different track sizes.
 
-Now, the setting the seek times for each track is a bit tricky, as the same seek time is used for both up and down seek and their length may vary slighty +-10% on a real drive. What I did was, I opened each up/down sample in Audacity ja compared their length and set the seek time maybe 10% shorter of the shorter sample. E.g. If the shorter up sample is 150ms and down sample was 160ms, I would set seek_xxtrack_time_ms = 140ms.
+Now, the setting the seek times for each track is a bit tricky, as the same seek time is used for both up and down seek and their length may vary slighty +-10% on a real drive. What I did was, I opened each up/down sample in Audacity and compared their length and set the seek time maybe 10% shorter of the shorter sample. E.g. If the shorter up sample is 150ms and down sample was 160ms, I would set seek_xxtrack_time_ms = 140ms.
 
 This seek time does not dictate how long the sample is played. The sample is always fully played to the end regardless on what seek time ms setting is set in profile configuration. This seek time ms tells only the FDD to wait that amount of time, before interrupt is returned as the seek is complete and next FDD operation can continue. **Warning: Setting not optimal values here, might break FDD handling on some OS'ses or systems.** So it would be good to test new fdd audio profiles with various systemns, from original IBM PC, PCJr to later systems and also different OS installation, like OS/2, Linux FDD installation medias.
 
