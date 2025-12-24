@@ -15,7 +15,7 @@ You're in correct place if you're keen to write and new floppy disk (FDD) sounds
 - Spindle motor startup sample
 - Spindle motor stopping sample
 - Spindle motor running sample
-- Optional: BIOS POST tes specific samples
+- Optional: BIOS POST FDD test specific samples
 
 Sample recordings can be in any formet that your audio editor accepts. **The final edited samples need to be in PCM WAVE format, 16-bit, 48000Hz and preferably mono.**
 
