@@ -70,7 +70,7 @@ E.g. "assets/sounds/fdd/Epson_3.5_SD-800_1.44M_80tracks/"
 
 ## 3. Adding samples to the FDD audio profile configuration file
 
-After you have all the samples ready and can add new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/". Add a new Profile section with running number identifier and fields as follows:
+After you have all the samples ready you can start to add a new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/". Add a new Profile section with running number identifier and fields as follows:
 <img width="2754" height="300" alt="image" src="https://github.com/user-attachments/assets/a1f5a1c8-82e6-4541-9a50-ea2373bb6e9a" />
 ...
 <img width="2674" height="125" alt="image" src="https://github.com/user-attachments/assets/f17c0a18-9cfd-47a3-adbf-4ed9572d6be4" />
