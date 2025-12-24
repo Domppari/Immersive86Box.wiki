@@ -70,42 +70,58 @@ E.g. "assets/sounds/fdd/Epson_3.5_SD-800_1.44M_80tracks/"
 
 ## 3. Adding samples to the FDD audio profile configuration file
 
-After you have all the samples ready and can add new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/"
+After you have all the samples ready and can add new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/". Add a new Profile section with running number identifier and fields as follows:
 
+`code`
 
+[Profile "9"]
+id = 9
+name = Alps Electric Co Ltd DF354H148F 3.5" 1.44MB 80 tracks
+internal_name = Alps_3.5_80t
+spindlemotor_start_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_start.wav
+spindlemotor_start_volume = 2.0
+spindlemotor_loop_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_loop.wav
+spindlemotor_loop_volume = 2.0
+spindlemotor_stop_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_stop.wav
+spindlemotor_stop_volume = 2.0
+seek_up_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_1up.wav
+seek_up_1track_volume = 2.0
+seek_down_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_1down.wav
+seek_down_1track_volume = 2.0
+seek_up_2track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_2up.wav
+seek_up_2track_volume = 2.0
+seek_down_2track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_2down.wav
+seek_down_2track_volume = 2.0
+...
+seek_up_77track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_77up.wav
+seek_up_77track_volume = 2.0
+seek_down_77track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_77down.wav
+seek_down_77track_volume = 2.0
+seek_up_78track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_78up.wav
+seek_up_78track_volume = 2.0
+seek_down_78track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_78down.wav
+seek_down_78track_volume = 2.0
+seek_up_79track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_79up.wav
+seek_up_79track_volume = 2.0
+seek_down_79track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_79down.wav
+seek_down_79track_volume = 2.0
+seek_1track_time_ms = 30.0
+seek_2track_time_ms = 35.0
+...
+seek_77track_time_ms = 420.0
+seek_78track_time_ms = 430.0
+seek_79track_time_ms = 435.0
+total_tracks = 80
 
-
-- From 0...79 up
-- From 79...0 down
-- Spindle engine startup
-- Spindle engine shutdown
-- Spindle engine running
-- Optionally BIOS specific POST test samples
-
-- So you basically end up with 79 up samples and 79 down samples, which is 158 samples.
-- These samples need to be in WAV format, 16-bit, 48000KHz PCM preferably mono samples
-
-TODO: Record with PCDoctor 1.7/1.9
-- Full-seek
-- Funnel-test
-
-TODO: Editing the recording with Audacity
-- Cut all seek samples to individual clips
-- Name clips: up79, down78, up77...etc.
-- Fine-tune all clips to correct length
-- Possible fade-out effects per clip
-- Cut FDD motor sound to separate clip and verify it's a good loop
-- Export each clip to a WAV file with a proper name DrivePhysSize_DriveModel_DriveMake_DriveCapacity_DriveTracks.wav
-  - E.g. Panasonic_JU256_1.2MB_80tracks_seek_up1.wav
-- Add the exported clips to "assets/sounds/fdd/DrivePhysSize_DriveModel_DriveMake_DriveCapacity_DriveTracks" -folder
-
-TODO: Update audio profiles configuration file
-- Add new profile with proper full name and internal name
-- Add correct paths to sample files and set volume levels
-- Add correct track count
-- Update seek_track#_time_ms, check length of each clip and set the ms to around 10% smaller value
-  - E.g. if seek_10up/seek_10down clips are around 80ms length, value on seek_track10_time_ms should be aroun 70ms-75ms
-
-TODO: Add screenshots of each step
-
+Optional BIOS vendor specific BIOS POST test samples, e.g. AMIBIOS:
+amibios_post_seek_up_48track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post48up.wav
+amibios_post_seek_up_48track_volume = 2.0
+amibios_post_seek_down_38track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post38down.wav
+amibios_post_seek_down_38track_volume = 2.0
+amibios_post_seek_down_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post10-0.wav
+amibios_post_seek_down_1track_volume = 2.0
+amibios_post_seek_48track_time_ms = 300.0
+amibios_post_seek_38track_time_ms = 250.0
+amibios_post_seek_1track_time_ms = 10.0
+`code`
 
