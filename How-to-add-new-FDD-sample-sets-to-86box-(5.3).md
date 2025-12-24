@@ -2,7 +2,7 @@
 
 You're in correct place if you're keen to write and new floppy disk (FDD) sounds sample set for the 86box! The following things need to happen for it to succeed. I will later elaborate each section in more detail.
 
-## Creation an FDD sample set requires
+## Creation of an FDD sample set requires
 1. FDD sound recordings from an actual drive
 2. Edit the FDD sound samples by cutting only the relevent parts and save/export to disk
 3. Add new sample set to assets/sounds/fdd/fdd_audio_profile.cfg configuration
