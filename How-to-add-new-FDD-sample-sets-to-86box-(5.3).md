@@ -32,7 +32,7 @@ Following screenshot contains first two tests from a PCDoctor recording and indi
 First lets get the 0->79 and 79->0 samples. Following screenshots a section the 0-79 and 79-0 seeks are zoomed in to the view and split into separate clips.
 <img width="1586" height="200" alt="image" src="https://github.com/user-attachments/assets/21474645-084c-4588-8b90-98d772af5872" />
 
-Usually in this point a create a separate track where I copy and paste all the seek clips and name the clips "79up", 79down". Then I start clipping the funnel test samples. I'll skip the first 0->79 and start from 79->1, 1->76 and so on. I'll clip the samples and name them.
+Usually at this point I create a separate track where I copy and paste all the seek clips and name the clips "79up", 79down". Then I start clipping the funnel test samples. I'll skip the first 0->79 and start from 79->1, 1->76 and so on. I'll clip the samples and name them.
 <img width="2556" height="152" alt="image" src="https://github.com/user-attachments/assets/84e411bc-d3d9-49e2-b41b-30d5e230832e" />
 
 After a splitted track to seek clips and named the clips, I usually edited each clip so that excess audio is removed and then used "Fade Out"-effect at the end of the clip to fade out last maybe couple of milliseconds. The idea here is that we don't want to cut too much as the track seek sound has small echo and if we cut the clip too short the resulting sample also sounds like it was cut in the end. Fading out also helps to reduce the "hard cut".
