@@ -104,7 +104,7 @@ spindlemotor_stop_volume = 2.0
 
 Volume levels can be set to 1.0 if you edit the samples to have to "correct" volume that sound right, but if you're lazy you can change the volume of each sample in the configuration file.  
 
-Add paths to seek samnples and set volume levels  
+Add paths to seek samples and set volume levels  
 ```
 seek_up_1track_file = assets/sounds/[Folder]/[Filename]  
 seek_up_1track_volume = 2.0  
