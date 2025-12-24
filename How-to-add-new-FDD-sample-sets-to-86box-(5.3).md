@@ -71,57 +71,59 @@ E.g. "assets/sounds/fdd/Epson_3.5_SD-800_1.44M_80tracks/"
 ## 3. Adding samples to the FDD audio profile configuration file
 
 After you have all the samples ready and can add new audio profile in the fdd_audio_profiles.cfg found in "/assets/sounds/fdd/". Add a new Profile section with running number identifier and fields as follows:
-
-`code`
-
-[Profile "9"]
-id = 9
-name = Alps Electric Co Ltd DF354H148F 3.5" 1.44MB 80 tracks
-internal_name = Alps_3.5_80t
-spindlemotor_start_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_start.wav
-spindlemotor_start_volume = 2.0
-spindlemotor_loop_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_loop.wav
-spindlemotor_loop_volume = 2.0
-spindlemotor_stop_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_motor_stop.wav
-spindlemotor_stop_volume = 2.0
-seek_up_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_1up.wav
-seek_up_1track_volume = 2.0
-seek_down_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_1down.wav
-seek_down_1track_volume = 2.0
-seek_up_2track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_2up.wav
-seek_up_2track_volume = 2.0
-seek_down_2track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_2down.wav
-seek_down_2track_volume = 2.0
+<img width="2754" height="350" alt="image" src="https://github.com/user-attachments/assets/a1f5a1c8-82e6-4541-9a50-ea2373bb6e9a" />
 ...
-seek_up_77track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_77up.wav
-seek_up_77track_volume = 2.0
-seek_down_77track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_77down.wav
-seek_down_77track_volume = 2.0
-seek_up_78track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_78up.wav
-seek_up_78track_volume = 2.0
-seek_down_78track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_78down.wav
-seek_down_78track_volume = 2.0
-seek_up_79track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_79up.wav
-seek_up_79track_volume = 2.0
-seek_down_79track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_79down.wav
-seek_down_79track_volume = 2.0
+<img width="2674" height="150" alt="image" src="https://github.com/user-attachments/assets/f17c0a18-9cfd-47a3-adbf-4ed9572d6be4" />
+<img width="300" height="60" alt="image" src="https://github.com/user-attachments/assets/93fb9f7e-848e-48b4-93b2-fb328a297c33" />
+
+...
+
+<img width="300" height="75" alt="image" src="https://github.com/user-attachments/assets/ff23c5a1-0c61-47b3-a198-d05e7bd89f49" />
+
+Add new Profile with unique (counter) id  
+```
+[Profile "9"]  
+id = 9  
+```
+
+Add full name and internal name for your profile  
+```
+name = Alps Electric Co Ltd DF354H148F 3.5" 1.44MB 80 tracks  
+internal_name =  Alps_3.5_80t  
+```
+
+Add paths to spindle motor audio samples and set desired volume levels  
+```
+spindlemotor_start_file = assets/sounds/fdd/[Folder]/[Filename]  
+spindlemotor_start_volume = 2.0  
+spindlemotor_loop_file = assets/sounds/fdd/[Folder]/[Filename]  
+spindlemotor_loop_volume = 2.0  
+spindlemotor_stop_file = assets/sounds/fdd/[Folder]/[Filename]  
+spindlemotor_stop_volume = 2.0  
+```
+
+Volume levels can be set to 1.0 if you edit the samples to have to "correct" volume that sound right, but if you're lazy you can change the volume of each sample in the configuration file.  
+
+Add paths to seek samnples and set volume levels  
+```
+seek_up_1track_file = assets/sounds/[Folder]/[Filename]  
+seek_up_1track_volume = 2.0  
+seek_down_1track_file = assets/sounds/[Folder]/[Filename]  
+seek_down_1track_volume = 2.0  
+...  
+seek_up_79track_file = assets/sounds/[Folder]/[Filename]  
+seek_up_79track_volume = 2.0  
+seek_down_79track_file = assets/sounds/[Folder]/[Filename]  
+seek_down_79track_volume = 2.0  
+```
+
+Add seek times for each track
+```
 seek_1track_time_ms = 30.0
 seek_2track_time_ms = 35.0
+seek_3track_time_ms = 40.0
 ...
 seek_77track_time_ms = 420.0
 seek_78track_time_ms = 430.0
 seek_79track_time_ms = 435.0
-total_tracks = 80
-
-Optional BIOS vendor specific BIOS POST test samples, e.g. AMIBIOS:
-amibios_post_seek_up_48track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post48up.wav
-amibios_post_seek_up_48track_volume = 2.0
-amibios_post_seek_down_38track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post38down.wav
-amibios_post_seek_down_38track_volume = 2.0
-amibios_post_seek_down_1track_file = assets/sounds/fdd/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks/3.5_Alps_Electric_Co_Ltd_DF354H148F_1.44M_80tracks_post10-0.wav
-amibios_post_seek_down_1track_volume = 2.0
-amibios_post_seek_48track_time_ms = 300.0
-amibios_post_seek_38track_time_ms = 250.0
-amibios_post_seek_1track_time_ms = 10.0
-`code`
-
+```
