@@ -61,7 +61,7 @@ Notice also the settings in the export dialog:
 
 <img width="648" height="664" alt="image" src="https://github.com/user-attachments/assets/e50ad62a-dc6a-45ef-97e8-b8c0b915f21b" />
 
-Similarly you can clip the spindle motor starting sound, stopping sound and running sound. The running sound being the most important of these as you need to set the loop-mode active in Audacity and hear it by ear. The motor loop sound should not be too short - as it will start to sound really monotone and repeating, and not too long. Lenth from one second to maybe 1.5 seconds usually is a good choice.
+Similarly you can clip the spindle motor starting sound, stopping sound and running sound. The running sound being the most important of these as you need to set the loop-mode active in Audacity and hear it by ear. The motor loop sound should not be too short - as it will start to sound really monotone and repeating, and not too long. Length from one second to maybe 1.5 seconds usually is a good choice.
 
 Spindle motor start and stop sound are typically much shorter.
 
